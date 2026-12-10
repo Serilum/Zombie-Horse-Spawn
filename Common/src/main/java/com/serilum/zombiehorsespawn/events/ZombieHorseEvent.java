@@ -1,7 +1,7 @@
 package com.serilum.zombiehorsespawn.events;
 
-import com.natamus.collective.functions.BlockPosFunctions;
-import com.natamus.collective.functions.HashMapFunctions;
+import com.serilum.collective.functions.BlockPosFunctions;
+import com.serilum.collective.functions.HashMapFunctions;
 import com.serilum.zombiehorsespawn.config.ConfigHandler;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;

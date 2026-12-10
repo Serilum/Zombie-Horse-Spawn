@@ -1,7 +1,7 @@
 package com.serilum.zombiehorsespawn;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.zombiehorsespawn.events.ZombieHorseEvent;
 import com.serilum.zombiehorsespawn.util.Reference;
 import net.fabricmc.api.ModInitializer;

@@ -1,7 +1,7 @@
 package com.serilum.zombiehorsespawn;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.zombiehorsespawn.forge.config.IntegrateForgeConfig;
 import com.serilum.zombiehorsespawn.forge.events.ForgeZombieHorseEvent;
 import com.serilum.zombiehorsespawn.util.Reference;
