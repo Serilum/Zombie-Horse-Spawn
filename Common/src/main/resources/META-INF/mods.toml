@@ -6,7 +6,7 @@ logoFile="icon.png"
 
 [[mods]]
 modId="zombiehorsespawn"
-version="5.6"
+version="5.7"
 displayName="Zombie Horse Spawn"
 displayURL="https://serilum.com/mod/zombie-horse-spawn"
 authors="Serilum"
@@ -14,7 +14,7 @@ description='''Allows the zombie horse to spawn with a zombie riding it and othe
 '''
 credits='''Thank you very much to my Membership sponsors for supporting the development of this mod:  
 
-AnyankaT, aternosorg, Cherriesaurus, Linda Jansen, MWS, Tyler Behl   
+aternosorg, Cherriesaurus, Linda Jansen, losivart, MWS, Tyler Behl   
 
 If you would like to contribute too, check out https://serilum.com/donate Appreciate it! <3   
 '''
@@ -22,7 +22,7 @@ If you would like to contribute too, check out https://serilum.com/donate Apprec
 [[dependencies.zombiehorsespawn]]
     modId="collective"
     mandatory=true
-    versionRange="[8.59,)"
+    versionRange="[9.6,)"
     ordering="NONE"
     side="BOTH"
 
