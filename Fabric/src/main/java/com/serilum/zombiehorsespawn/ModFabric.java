@@ -2,16 +2,11 @@ package com.serilum.zombiehorsespawn;
 
 import com.serilum.collective.check.RegisterMod;
 import com.serilum.collective.check.ShouldLoadCheck;
-import com.serilum.zombiehorsespawn.events.ZombieHorseEvent;
 import com.serilum.zombiehorsespawn.util.Reference;
 import net.fabricmc.api.ModInitializer;
-import net.fabricmc.fabric.api.event.lifecycle.v1.ServerEntityEvents;
-import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
-import net.minecraft.server.level.ServerLevel;
-import net.minecraft.world.entity.Entity;
 
 public class ModFabric implements ModInitializer {
-	
+
 	@Override
 	public void onInitialize() {
 		if (!ShouldLoadCheck.shouldLoad(Reference.MOD_ID)) {
@@ -27,13 +22,7 @@ public class ModFabric implements ModInitializer {
 	}
 
 	private void loadEvents() {
-		ServerTickEvents.START_LEVEL_TICK.register((ServerLevel world) -> {
-			ZombieHorseEvent.onWorldTick(world);
-		});
 
-		ServerEntityEvents.ENTITY_LOAD.register((Entity entity, ServerLevel world) -> {
-			ZombieHorseEvent.onEntityJoin(world, entity);
-		});
 	}
 
 	private static void setGlobalConstants() {

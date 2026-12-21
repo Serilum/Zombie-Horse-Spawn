@@ -3,7 +3,6 @@ package com.serilum.zombiehorsespawn;
 import com.serilum.collective.check.RegisterMod;
 import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.zombiehorsespawn.forge.config.IntegrateForgeConfig;
-import com.serilum.zombiehorsespawn.forge.events.ForgeZombieHorseEvent;
 import com.serilum.zombiehorsespawn.util.Reference;
 import net.minecraftforge.eventbus.api.bus.BusGroup;
 import net.minecraftforge.fml.common.Mod;
@@ -30,7 +29,7 @@ public class ModForge {
 	}
 
 	private void loadComplete(final FMLLoadCompleteEvent event) {
-		ForgeZombieHorseEvent.registerEventsInBus();
+
 	}
 
 	private static void setGlobalConstants() {
