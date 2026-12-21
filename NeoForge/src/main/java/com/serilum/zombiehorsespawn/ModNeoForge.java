@@ -3,9 +3,7 @@ package com.serilum.zombiehorsespawn;
 import com.natamus.collective.check.RegisterMod;
 import com.natamus.collective.check.ShouldLoadCheck;
 import com.serilum.zombiehorsespawn.neoforge.config.IntegrateNeoForgeConfig;
-import com.serilum.zombiehorsespawn.neoforge.events.NeoForgeZombieHorseEvent;
 import com.serilum.zombiehorsespawn.util.Reference;
-import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModLoadingContext;
 import net.neoforged.fml.common.Mod;
@@ -30,7 +28,7 @@ public class ModNeoForge {
 	}
 
 	private void loadComplete(final FMLLoadCompleteEvent event) {
-		NeoForge.EVENT_BUS.register(NeoForgeZombieHorseEvent.class);
+
 	}
 
 	private static void setGlobalConstants() {
